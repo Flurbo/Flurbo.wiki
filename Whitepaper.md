@@ -1,3 +1,5 @@
+# Flurbo
+
 ## A coin to rival all crypto-currencies in ease of use for the end user.
 
 ### Introduction
